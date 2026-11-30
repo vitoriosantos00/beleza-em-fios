@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" role="img" aria-label="Foto provisória">
+<rect width="1000" height="1250" fill="#EFE6D8"/>
+<rect x="24" y="24" width="952" height="1202" fill="none" stroke="#C9BBA8" stroke-dasharray="6 8"/>
+<path d="M300 525 q200 -75 400 0" fill="none" stroke="#A8B596" stroke-width="2" stroke-linecap="round"/>
+<text x="50%" y="650" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="45" fill="#4C3527">Foto provisória</text>
+<text x="50%" y="700" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="2" fill="#6E6258">SUBSTITUA POR FOTO DA MARCA</text>
+</svg>
