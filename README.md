@@ -3,7 +3,7 @@
 > **Beleza em Fios — por Rayssa Santos**
 > *Cuidando da sua autoestima, fio a fio 💕*
 
-Landing page oficial da marca **Beleza em Fios**: design de sobrancelhas, henna e beleza natural em **Boquim, Sergipe**, com atendimento mediante marcação prévia.
+Landing page oficial da marca **Beleza em Fios**: design de sobrancelhas e henna em **Boquim, Sergipe**, com atendimento mediante marcação prévia.
 
 ## Objetivo
 
@@ -16,7 +16,7 @@ Servir de vitrine profissional e de canal de conversão, pensada para quem chega
 | Marca | Beleza em Fios |
 | Profissional | Rayssa Santos |
 | Slogan oficial | Cuidando da sua autoestima, fio a fio 💕 |
-| Especialidades | Sobrancelhas • Henna • Beleza natural |
+| Especialidades | Sobrancelhas • Henna |
 | Localização | Boquim — Sergipe |
 | Instagram | [@belezaemfios___](https://www.instagram.com/belezaemfios___/) |
 | WhatsApp | (79) 99638-1342 |

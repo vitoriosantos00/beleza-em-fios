@@ -107,7 +107,7 @@
   .about__grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(3rem, 6vw, 7rem); }
 
   /* Serviços em três colunas editoriais */
-  .services__list { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-7); border-top: 0; }
+  .services__list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-7); border-top: 0; }
   .service { border-bottom: 0; border-top: var(--line-thin); padding-top: var(--space-6); }
 
   /* Galeria assimétrica */
